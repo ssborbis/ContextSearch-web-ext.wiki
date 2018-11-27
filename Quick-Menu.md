@@ -1,7 +1,6 @@
-# Opening
-
 ![](https://raw.githubusercontent.com/ssborbis/ContextSearch-web-ext/native-app-support/media/qm.gif)
 
+## Opening
 1. Select text
 2. Hold right-click (default)
 
